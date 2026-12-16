@@ -2,6 +2,14 @@
 
 A small SwiftUI app for showcasing how `NSCache` behaves. It loads Pokémon artwork from PokéAPI, caches it in memory, and lets you play with the cache to fill up, hit its limits and see it drop images in real time.
 
+<p align="center">
+  <img width="300" alt="RocketSim_Screenshot_iPhone_18_Pro_6 3_2026-12-16_18 01 42_converted" src="https://github.com/user-attachments/assets/f63cfdfb-f51f-4ca9-9712-45672381e411" />
+  <img width="300" alt="RocketSim_Screenshot_iPhone_18_Pro_6 3_2026-12-16_18 02 14_converted" src="https://github.com/user-attachments/assets/8551d46d-d04a-4f87-b502-b5f9c2aeff2b" />
+</p>
+
+
+
+
 ## Things to try
 
 1. Scroll the Pokémon list, then open Playground to see the cached images.
